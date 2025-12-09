@@ -1,0 +1,59 @@
+{
+  "backend": [
+    "java",
+    "spring boot",
+    "spring",
+    "rest api",
+    "restful",
+    "node.js",
+    "node",
+    "express",
+    "django",
+    "flask",
+    "sql",
+    "mysql",
+    "postgresql",
+    "mongodb",
+    "redis",
+    "docker",
+    "kubernetes",
+    "microservices",
+    "distributed systems"
+  ],
+  "frontend": [
+    "html",
+    "css",
+    "javascript",
+    "typescript",
+    "react",
+    "next.js",
+    "redux",
+    "tailwind",
+    "responsive design"
+  ],
+  "data_science": [
+    "python",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "machine learning",
+    "deep learning",
+    "tensorflow",
+    "pytorch",
+    "statistics",
+    "sql",
+    "data visualization"
+  ],
+  "devops": [
+    "docker",
+    "kubernetes",
+    "ci/cd",
+    "github actions",
+    "jenkins",
+    "aws",
+    "azure",
+    "gcp",
+    "linux",
+    "terraform"
+  ]
+}

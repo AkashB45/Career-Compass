@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "text": "For entry-level backend roles, focus on one backend language (Java, Python, or Node.js), REST APIs, databases (SQL or MongoDB), Git, and basic deployment concepts like Docker or cloud platforms."
+  },
+  {
+    "id": 2,
+    "text": "For frontend developer positions, build strong skills in HTML, CSS, JavaScript, React, responsive design, and version control. A couple of portfolio projects with clean UI will significantly improve your chances."
+  },
+  {
+    "id": 3,
+    "text": "For data science roles, you should be comfortable with Python, statistics, pandas, numpy, scikit-learn, SQL, and visualizations. Start with small end-to-end projects like house price prediction or customer churn analysis."
+  },
+  {
+    "id": 4,
+    "text": "For DevOps or cloud roles, understanding Linux, Docker, CI/CD pipelines, cloud platforms like AWS or Azure, and infrastructure-as-code tools will give you a strong foundation."
+  }
+]

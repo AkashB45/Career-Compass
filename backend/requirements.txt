@@ -1,0 +1,8 @@
+flask
+flask-cors
+pdfplumber
+sentence-transformers
+scikit-learn
+numpy
+python-dotenv
+nltk

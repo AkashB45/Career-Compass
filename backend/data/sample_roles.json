@@ -1,0 +1,14 @@
+{
+  "backend_developer": {
+    "title": "Backend Developer",
+    "core_skills": ["java", "spring boot", "rest api", "sql", "docker"]
+  },
+  "frontend_developer": {
+    "title": "Frontend Developer",
+    "core_skills": ["javascript", "react", "html", "css", "responsive design"]
+  },
+  "data_scientist": {
+    "title": "Data Scientist",
+    "core_skills": ["python", "pandas", "numpy", "scikit-learn", "statistics"]
+  }
+}

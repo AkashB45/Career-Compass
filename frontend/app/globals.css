@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+/* Optional smooth transitions */
+* {
+  transition: background-color 0.2s, color 0.2s;
+}
+
+
+/* React Flow controls styling for visibility on dark background */
+/* Fix React Flow controls to show properly */
+.react-flow__controls {
+  background: transparent !important;
+}
+
+.react-flow__controls-button {
+  background-color: #020617 !important; /* near slate-950 */
+  border: 1px solid #4b5563 !important;
+}
+
+.react-flow__controls-button svg {
+  fill: #f9fafb !important;
+  stroke: #f9fafb !important;
+}
+.react-flow__controls-button:hover {
+  background-color: #334155 !important;
+}
+
+/* .react-flow__controls-button svg {
+  width: 14px;
+  height: 14px;
+  
+} */
+
+/* Ensure flow wrapper has solid color for html2canvas */
+#flow-wrapper {
+  
+  background-color: #050816;
+}
